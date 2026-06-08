@@ -1,0 +1,14 @@
+[Unit]
+Description=US Unemployment Rate Sniper Scraper Service
+After=network.target
+
+[Service]
+User=ec2-user
+Group=ec2-user
+WorkingDirectory=/home/ec2-user
+ExecStart=/home/ec2-user/US_Unemployment_Rate_sniper
+Restart=always
+RestartSec=60
+
+[Install]
+WantedBy=multi-user.target
